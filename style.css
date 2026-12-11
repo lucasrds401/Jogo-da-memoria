@@ -12,7 +12,7 @@ body{
 
 .tabuleiro {
     display: grid;
-    grid-template-columns: repeat(5, 145px);
+    grid-template-columns: repeat(4, 145px);
     gap: 15px;
     justify-content: center;
     margin-top: 30px;

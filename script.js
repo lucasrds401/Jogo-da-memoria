@@ -1,9 +1,8 @@
-
 console.log("Jogo da memória iniciado!");
 
 const tabuleiro = document.getElementById("tabuleiro");
 const reiniciar = document.getElementById("reiniciar");
-const contador = document.getElementById("tentativas");
+
 
 const cartas = [
     // Coloque aqui os nomes das suas 18 fotos, cada uma duas vezes.
@@ -33,7 +32,6 @@ function embaralhar(array) {
 let primeiraCarta = null;
 let segundaCarta = null;
 let bloqueioTabuleiro = false;
-let tentativas = 0;
 
 function criarTabuleiro() {
     tabuleiro.innerHTML = "";
@@ -67,9 +65,6 @@ function criarTabuleiro() {
             } else {
                 segundaCarta = carta;
                 bloqueioTabuleiro = true;
-
-                tentativas++;
-                contador.textContent = tentativas;
 
                 const imagem1 = primeiraCarta.querySelector("img").src;
                 const imagem2 = segundaCarta.querySelector("img").src;
