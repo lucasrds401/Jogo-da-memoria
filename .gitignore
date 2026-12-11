@@ -1,0 +1,6 @@
+# Fotos pessoais da família
+imagens/
+
+# Arquivos desnecessários
+.DS_Store
+Thumbs.db
