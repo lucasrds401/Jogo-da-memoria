@@ -17,7 +17,11 @@ const cartas = [
     "Alberlan.png", 
     "Alberlan.png", 
     "Sabrina.png", 
-    "Sabrina.png"
+    "Sabrina.png",
+    "Lucas.png",
+    "Lucas.png",
+    "Mamãe.png",
+    "Mamãe.png"
 ];
 
 function embaralhar(array) {
