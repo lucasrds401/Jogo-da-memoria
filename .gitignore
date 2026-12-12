@@ -1,6 +1,9 @@
 # Fotos pessoais da família
 imagens/
+/www/imagens/
 
 # Arquivos desnecessários
 .DS_Store
 Thumbs.db
+
+/node_modules/

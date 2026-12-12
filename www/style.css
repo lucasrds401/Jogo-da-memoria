@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: papayawhip;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 15px;
+}
+
+h1 {
+    text-align: center;
+    color: rebeccapurple;
+    font-size: 30px;
+    margin: 15px 0 25px;
+}
+
+.tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.carta {
+    background-color: white;
+    border-radius: 8px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(14px, 4vw, 24px);
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.carta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#reiniciar {
+    display: block;
+    margin: 25px auto;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: rebeccapurple;
+    color: white;
+    cursor: pointer;
+}
+
+
+@media (max-width: 600px) {
+    body {
+        padding: 8px;
+    }
+
+    .tabuleiro {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
+
